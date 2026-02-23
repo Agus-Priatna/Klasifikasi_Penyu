@@ -1,0 +1,4 @@
+0 Penyu Hijau
+1 Penyu Sisik
+2 Penyu Lekang
+3 Bukan Penyu Hijau, Sisik, atau Lekang
